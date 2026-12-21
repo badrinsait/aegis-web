@@ -1,0 +1,14 @@
+{
+  "name": "aegis-web",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "secrets": "node scripts/generate-secrets.mjs",
+    "deploy": "npx wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.36.0"
+  }
+}
